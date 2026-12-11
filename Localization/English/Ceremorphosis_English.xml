@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+    <!-- THIS HANDLE STORES THE CUSTOM GAME OVER TEXT THAT OVERWRITES THE GAME OVER SCREEN. -->
+    <content contentuid="h14aa8bf40d7e4a3c8ecb82d3767e5fcfg354" version="1">Time has run out. Ceremorphosis has claimed you. Your soul is lost. Your body destroyed. What remains belongs only to the Grand Design...</content>
+
+    <!-- LOCALISATION HANDLES FOR THE MOD's CONTENTS -->
+    <content contentuid="hfab4966ed13443eb87076ad3e931d34099c2" version="1">Ceremorphosis Progression</content>
+    <content contentuid="h5a51f1dbeaf1439dae012b5babf9b6aecg49" version="1">A count of the days this creature has carried the tadpole. It rises by one every long rest while they travel with you, whether or not the disease has started progressing, and pauses while they are away from your party or dead. This count carries no penalty by itself and doesn't decide the stage of the disease - it simply keeps track of how long they've been infected.</content>
+    <content contentuid="hf6cb3cf2e40f48afb07c7c245be015452ed8" version="1">Ceremorphosis: Infection</content>
+    <content contentuid="hea1ae701b0204398b14c57f509aff4d6a99a" version="1">The first stage of Ceremorphosis, the initial infection. A tadpole has been inserted via the eyesocket, and is making its home within the brain. Initial symptoms include disorientation, insomnia, and anxiety. This stage grants disadvantage on Intelligence and Wisdom saving throws.</content>
+    <content contentuid="h0942d9874fe744ea88f036291a663d8ae304" version="1">Ceremorphosis: Incubation</content>
+    <content contentuid="h2bd913cba7d24608869a808ba3b224de9f71" version="1">The second stage of Ceremorphosis, incubation. The illithid tadpole has begun to integrate itself into the victim's nervous system. It feeds upon childhood memories and repressed traumas - memories that are fragmented and easily forgotten - creating a false sense of ease within the victim. Symptoms include absent mindedness, blurred vision, and mood swings. This stage reduces Intelligence and Wisdom by 1, and randomly reduces one further ability score by 2.</content>
+    <content contentuid="hb2274c3b793e4c5594649a163b59b0d9dcg9" version="1">Ceremorphosis: Malaise</content>
+    <content contentuid="ha2f53b9b5d5a447390eca7647e51dc2eg231" version="1">The third stage of Ceremorphosis. The tadpole has co-opted the victim's metabolism, preparing them for transformation. Symptoms include confusion, restlessness, fatigue, and an impending sense of doom. This stage reduces Constitution by 2, and randomly reduces one further ability score by 3.</content>
+    <content contentuid="h1a17056c421b406798d513af90c63bcb5723" version="1">Ceremorphosis: Myalgia</content>
+    <content contentuid="h3db8d6655eb74f6a9e836bdb2b2b1cee6677" version="1">The fourth stage of Ceremorphosis. The tadpole has tripled in size since insertion, and has consumed brainmatter to accommodate itself. The tadpole has begun to take over the victim's immune system, which is now embroiled in a civil war it has no hope to win. Symptoms include bleeding gums, arthritis, bleeding sores, and coughing fits. This stage reduces Intelligence, Wisdom, and Constitution by 3 each, and randomly reduces one further ability score by 4.</content>
+    <content contentuid="h7d28dc6c164647a1be125e255805e59b494c" version="1">Ceremorphosis: Pyrexia</content>
+    <content contentuid="h6860e27910d543018b4128ca5c22cd44a6fd" version="1">The fifth stage of Ceremorphosis. The tadpole has entirely taken over the victim's autonomic functions. The immune system has been conquered, and the tadpole has begun to turn it against their host to prepare the body for ceremorphosis. High fever and systemic organ failure are expected at this stage. This stage reduces Constitution, Intelligence, and Wisdom by 5 each, and randomly reduces one further ability score by 6.</content>
+    <content contentuid="h2a2cda63f4f54c50b91ace2c8f11115aagfc" version="1">Ceremorphosis: Fugue</content>
+    <content contentuid="h8655c2181d7241cb9ac22c9f65276854121g" version="1">The sixth stage of Ceremorphosis, and the penultimate stage. The tadpole having totally integrated itself into the victim's body, it enters a brief state of hibernation as it prepares to emerge. The victim's higher brain functions have been preserved until this point to protect the host body - and are now slowly consumed to feed the tadpole as it transitions to a pupal state. Symptoms include amnesia, aphasia, and coma. This stage reduces Intelligence, Wisdom, and Charisma by 6 each.</content>
+    <content contentuid="hfcf784a841c34e7c934c910bc939e1640500" version="1">Ceremorphosis: Liquefaction</content>
+    <content contentuid="hbea683188b604076bce39b3f9d01ef2d7f80" version="1">The final stage of Ceremorphosis. The victim's body has begun to liquify as material around the victim's skeleton is converted into the nascent mind flayer. Unnecessary organs, muscles and skin slough off as they necrotise. The victim's brain is almost entirely replaced by the tadpole, giving the illusion that they are still alive. But make no mistake. The emergence of a newborn illithid is imminent. This stage reduces Intelligence, Wisdom, and Constitution by 7 each.</content>
+
+    <content contentuid="hdd0af4ce489c44959c92cc3f103545b57046" version="1">Symptoms Worsened</content>
+    <content contentuid="hc3251c395ada466abc6e00af18d4baab3046" version="1">Indulging the power of the illithid tadpole has temporarily exacerbated the symptoms of ceremorphosis until you short or long rest. Gaining too many in a single day will also push the disease forward by extra days at your next long rest.</content>
+    <content contentuid="h92ce3524a3654be09a7c0118e636d148f3a1" version="1">Symptoms Suppressed</content>
+    <content contentuid="h20fef259d7c448e5866a5de078820c6f6740" version="1">The symptoms of ceremorphosis have been temporarily suppressed, easing the ability score penalties of the disease's current stage. Symptoms Worsened are not affected.</content>
+    <content contentuid="h7bd4ec29d2ee4f66a7def627fb94e16129a1" version="1">Disease: Ceremorphosis</content>
+    <content contentuid="h3db05ff92ebe4019b6f2bcbe69d164b86d10" version="1">This creature is infected with an illithid tadpole, and is suffering the symptoms of ceremorphosis. Once the disease runs its course, they will die horribly as a nascent mind flayer emerges from within.</content>
+    <content contentuid="h41a3b3756c6041f3883fcb29159b399cgea8" version="1">Using tadpole powers no longer worsens your ceremorphosis symptoms. However, you can no longer suppress your symptoms by consuming tadpoles. Instead, you must kill a creature with your &lt;LSTag Type="Spell" Tooltip="Target_TAD_AbsorbIntellect"&gt;Absorb Intellect&lt;/LSTag&gt; power.</content>
+    <content contentuid="hb664723b68ff4110bf144dff54b8f5736cbf" version="1">Attempted Cure</content>
+    <content contentuid="h6da43c3ac0b04176bba139ba523299454033" version="1">Attempted, and failed, to cure an illithid infection. Though still afflicted, the attempt has nonetheless helped to slow the disease. Ceremorphosis will not progress tonight.</content>
+    <content contentuid="h4b2ef359f56746c2a2ae4249b44749866977" version="1">If any ability score is reduced to 0 or less, you die.</content>
+    <content contentuid="h48cf02ae3e6345c8b7b5629511860023e1b7" version="1">Ceremorphosis Stasis</content>
+    <content contentuid="h180f84cacb3b44b68da86380dca126e10d4d" version="1">Exposure to a strange power in the Astral Prism has slowed progression of ceremorphosis to a crawl. The disease will not progress tonight.</content>
+    <content contentuid="h896e1e2f4ead445cb81e67dc68db2872dcd1" version="1">Symptoms Temporarily Suppressed</content>
+    <content contentuid="haf1be506387f4d9a901712315d0a0b1212d5" version="1">Consuming intellect has temporarily suppressed your ceremorphosis symptoms.</content>
+    <content contentuid="he50b4061bdc141a594ef80c2080d20bbcd58" version="1">How many long rests can you take before the game ends.</content>
+    <content contentuid="hf9ad3ea81e74499eaccd0962df63d8a095bg" version="1">Days to Live</content>
+    <content contentuid="hd0126fab308a4ac09fb883a1e092d3d98ac8" version="1">Day Limit</content>
+    <content contentuid="h51b0f8e5f685404bb26d13f18c4afacca1d7" version="1">How many stacks of Symptoms Worsened a character can gain in a single day before the disease takes an extra day from them at their next long rest. Every full set counts, so gaining twice this many costs two extra days. Set to 0 to turn extra days off.</content>
+    <content contentuid="h94c0562852884404abe8fcd9d02fb56f808a" version="1">Symptoms Worsened Per Extra Day</content>
+    <content contentuid="he151a9f771c04004b51c9f5aa81005a5egf1" version="1">Punish Tadpole Powers</content>
+    <content contentuid="hcff227706ac843e29509b13a82ec119cd805" version="1">Symptoms worsen after using Tadpole Powers</content>
+    <content contentuid="h89a84957c2734905b4f6ecf08ee68eb5d2c4" version="1">How many stacks of Worsened Symptoms gained per tadpole power</content>
+    <content contentuid="hdfc493e84a164fcc9df06faa786b4e17e99c" version="1">Severity of Worsened Symptoms</content>
+    <content contentuid="ha4fba1feaf824025b5b00639ddc74bb8091e" version="1">Ceremorphosis Settings</content>
+    <content contentuid="ha07a4db75b62431c9ab2eb3e6ddbf6ba105d" version="1">Should consuming a tadpole to unlock a new power suppress symptoms?</content>
+    <content contentuid="he59423a4769b4c428582dcffe1bbcc64d99c" version="1">Unlocking Powers Suppress Symptoms</content>
+    <content contentuid="h9f575bd703ac48a5b94d9233d21d661265fb" version="1">Companion Options</content>
+    <content contentuid="h9fe515990b644a5682067e6ec3124e001981" version="1">What happens to companions that run out of time before the player?</content>
+    <content contentuid="he26eb6558d1f4daba6159035ee47156ef894" version="1">They die and can't be resurrected.</content>
+    <content contentuid="ha6c57003b7524fa2be6724dbacefbdfa39f4" version="1">They transform into hostile mind flayers.</content>
+    <content contentuid="hc8f7d792a47d4bad8245acd7f99b7bac4e73" version="1">Affect Companions</content>
+    <content contentuid="h35480ffccc804512a06330f6ad01540eag86" version="1">Should tadpoled, nonplayer origin characters be affected by ceremorphosis?</content>
+    <content contentuid="h3b94df16bc704a13a4fcb8249a26b04062e0" version="1">Affect Companions</content>
+    <content contentuid="h467cd3470d2845be8358554edf846dda52d5" version="1">Cure Attempts</content>
+    <content contentuid="hdf88be08b22347ec970e70e10984edab56c1" version="1">Can cure attempts be made?</content>
+    <content contentuid="h3d90902719a44244a0fa352295933130608e" version="1">Cure Attempts only suppress symptoms.</content>
+    <content contentuid="h4440bcd611dd4ca0b95d0b6204c367be7a30" version="1">Cure Attempts will prevent disease from progressing during the next long rest. (Default)</content>
+    <content contentuid="h2a0c2d0d73de493abeb7c11e84c1a9d073a8" version="1">Cure Attempts will prevent disease from progressing during the next long rest, and suppress symptoms for the day as well.</content>
+    <content contentuid="h1f557dddf8bc4cbbbce2174c7187b51eg622" version="1">How well are symptoms suppressed?</content>
+    <content contentuid="h2fcb0ef3814d4881b74b618dcb0b67fd0ad8" version="1">The current stage's ability score penalties are removed entirely, and Infection's disadvantage on Intelligence and Wisdom saving throws is cancelled.</content>
+    <content contentuid="hbe4aabf42fb746829a7ac12b5fbb584831e6" version="1">Half of each ability score penalty is suppressed, rounded in your favour (a -3 penalty becomes -1).</content>
+    <content contentuid="h86542e8dc16f4e86a46a31e5c3cb17e1f03f" version="1">How long are symptoms suppressed?</content>
+    <content contentuid="h6a88f45f601c41398909bc71bbff4992742f" version="1">Until Long Rest</content>
+    <content contentuid="hb4c073cdee194e83b9146844ae6fe68e0d1b" version="1">Until Short Rest</content>
+    <content contentuid="h2f8f1e12b17f4f36bffbda819b3c51c53d39" version="1">Half of each ability score penalty is suppressed, rounded against you (a -3 penalty becomes -2).</content>
+    <content contentuid="h0963fa96f0ec47d7b098d8ad4f6e49e40503" version="1">How long will suppressing symptoms last?</content>
+
+    <!-- PROGRESSION START SETTING -->
+    <content contentuid="h132e1abb3dca4fd3b85b70642798ccc3ba76" version="1">Progression Start</content>
+    <content contentuid="h380f98144cf34e2e88c446189d12ad142502" version="1">When long rests start advancing ceremorphosis. Everyone is infected (Day 1, Infection) from the start of the game either way; until progression starts they stay there, though gaining too many Symptoms Worsened in a day can still cost them extra days. Each of the Dream Visitor's dreams at camp counts as a visit, and so does meeting them in the Astral Prism.</content>
+    <content contentuid="h0739fc0f4e964ce7bda6c0b1f18526efa322" version="1">From the start of the game</content>
+    <content contentuid="hb60a432b4a3c4ec7a9af22412318da87ca72" version="1">After the Dream Visitor's first visit</content>
+    <content contentuid="h62674b38388a43d4a5728b7df84a484433e1" version="1">After the Dream Visitor's second visit</content>
+
+    <!-- RING OF MIND SHIELDING -->
+    <content contentuid="hd9f81fa79ee74675be3fb4ce29862934cafe" version="1">Mind Shield</content>
+    <content contentuid="hb157afded66042459cb03bf55031c2d137gb" version="1">The wearer can't be &lt;LSTag Type="Status" Tooltip="CHARMED"&gt;Charmed&lt;/LSTag&gt; or &lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;Frightened&lt;/LSTag&gt; and has &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to Psychic damage, but cannot draw on the power of their tadpole: they can't use tadpole powers, and any attempt to use the tadpole's power in conversation fails. While it is worn, ceremorphosis takes twice as long to progress. Each effect that slows ceremorphosis doubles its length again.</content>
+
+    <!-- MIND SHIELDS: PSYCHIC RESISTANCE AND CEREMORPHOSIS -->
+    <content contentuid="hef8b71fbd9b64360a6b0265c702fd4fd8ddc" version="1">Mind Laid Bare</content>
+    <content contentuid="h9ca91b91ed4d4593b38e7b7eac5cc572cf17" version="1">Drawing on the illithid tadpole has stripped away this creature's own &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to Psychic damage until their next long rest. Their ceremorphosis is no longer slowed, and drawing on the tadpole again will worsen their symptoms.</content>
+    <content contentuid="h675b11dff3eb4748986bac6dd9319ae10bbc" version="1">Ceremorphosis Delayed</content>
+    <content contentuid="hf42e50d3b8e94f0888b1aab1ff8119401052" version="1">The lingering effect of Elixirs of Psychic Resistance is holding the tadpole back. For each elixir, ceremorphosis will not progress during one coming long rest, though never two rests in a row. Drawing on the tadpole's power before then ends this effect.</content>
+    <content contentuid="hd05ef4ea49764b5786b274714fb335d26f7e" version="1">Mind Shield: a githyanki protected by this also can't be &lt;LSTag Type="Status" Tooltip="CHARMED"&gt;Charmed&lt;/LSTag&gt; or &lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;Frightened&lt;/LSTag&gt;, and their ceremorphosis takes twice as long to progress, but they cannot draw on the power of their tadpole: they can't use tadpole powers, and any attempt to use the tadpole's power in conversation fails. Each effect that slows ceremorphosis doubles its length again.</content>
+    <content contentuid="hbdac0e7b872241c9acee1e33457f463c106d" version="1">While this &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; holds, ceremorphosis takes twice as long to progress. Each effect that slows ceremorphosis doubles its length again. Drawing on the illithid tadpole's power strips the &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; away until the next long rest instead of worsening symptoms, and that night's rest progresses the disease as normal.</content>
+    <content contentuid="hb77d13ca125b426fad52b94711b52ea17bg4" version="1">If the tadpole's power is left alone while this lasts, ceremorphosis progresses as normal during the next long rest but not at all during the one after. Elixirs drunk on later days each hold back one more long rest, every other night. Drawing on the tadpole's power ends this effect instead of worsening symptoms, and loses every rest already held back.</content>
+    <content contentuid="h0e6fea93b3e348d3ba93e9f9269ae0410a2d" version="1">Boo's Protection</content>
+    <content contentuid="h1e3dc1fe45064cd992b89788b55eeb5765ae" version="1">Boo watches over Minsc's mind. Minsc has &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to Psychic damage and his ceremorphosis takes twice as long to progress. Each effect that slows ceremorphosis doubles its length again. Drawing on the illithid tadpole's power strips the &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; away until the next long rest instead of worsening symptoms, and that night's rest progresses the disease as normal. While an Elixir of Psychic Resistance lasts, Minsc's mind is shielded completely.</content>
+    <content contentuid="h711e923b553f468886c7624dc49c04e11fec" version="1">Astral Prism's Ward</content>
+    <content contentuid="h5b67413b12ee4d95991c7644c97d191f673c" version="1">The Astral Prism has shielded this creature's mind. They have &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to Psychic damage until their next long rest. Nothing can strip this protection away.</content>
+    <content contentuid="h78e863f226ff443383f93ccd4bfe7b17eg2d" version="1">Boo's Vigil</content>
+    <content contentuid="h71fb5cd55b074a409b0f321bed60cad791fc" version="1">With an Elixir of Psychic Resistance to help, Boo guards Minsc's mind completely. While the elixir lasts, Minsc is Immune to Psychic damage and can't be &lt;LSTag Type="Status" Tooltip="CHARMED"&gt;Charmed&lt;/LSTag&gt; or &lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;Frightened&lt;/LSTag&gt;, but cannot draw on the power of his tadpole: he can't use tadpole powers, and any attempt to use the tadpole's power in conversation fails. If it lasts until his next long rest, his ceremorphosis is slowed twice as much again that night.</content>
+</contentList>

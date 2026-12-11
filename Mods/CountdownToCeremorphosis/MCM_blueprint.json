@@ -1,0 +1,224 @@
+{
+    "SchemaVersion": 1,
+    "Optional": true,
+    "Tabs": [
+        {
+            "TabName": "Ceremorphosis Settings",
+            "TabId": "ceremorphosis_settings",
+            "Sections": [
+                {
+                    "SectionId": "day_limit",
+                    "SectionName": "Day Limit",
+                    "Settings": [
+                        {
+                            "Id": "limit_day_amount",
+                            "Name": "Days to Live",
+                            "Type": "slider_int",
+                            "Default": 7,
+                            "Description": "How many long rests can you take before the game ends.",
+                            "Handles": {
+                                "DescriptionHandle": "he50b4061bdc141a594ef80c2080d20bbcd58",
+                                "NameHandle": "hf9ad3ea81e74499eaccd0962df63d8a095bg"
+                            },
+                            "Options": {
+                                "Min": 7,
+                                "Max": 28
+                            }
+                        },
+                        {
+                            "Id": "progression_start",
+                            "Name": "Progression Start",
+                            "Description": "When long rests start advancing ceremorphosis. Everyone is infected (Day 1, Infection) from the start of the game either way; until progression starts they stay there, though gaining too many Symptoms Worsened in a day can still cost them extra days. The Ceremorphosis Progression count of days infected keeps rising either way. Each of the Dream Visitor's dreams at camp counts as a visit, and so does meeting them in the Astral Prism.",
+                            "Type": "enum",
+                            "Default": "From the Start",
+                            "Options": {
+                                "Choices": [
+                                    "From the Start",
+                                    "After the First Dream Visit",
+                                    "After the Second Dream Visit"
+                                ]
+                            },
+                            "Handles": {
+                                "NameHandle": "h132e1abb3dca4fd3b85b70642798ccc3ba76",
+                                "DescriptionHandle": "h380f98144cf34e2e88c446189d12ad142502",
+                                "ChoicesHandles": [
+                                    "h0739fc0f4e964ce7bda6c0b1f18526efa322",
+                                    "hb60a432b4a3c4ec7a9af22412318da87ca72",
+                                    "h62674b38388a43d4a5728b7df84a484433e1"
+                                ]
+                            }
+                        }
+                    ],
+                    "Handles": {
+                        "NameHandle": "hd0126fab308a4ac09fb883a1e092d3d98ac8"
+                    }
+                },
+                {
+                    "SectionId": "punish_tadpoles",
+                    "SectionName": "Punish Tadpole Powers",
+                    "Settings": [
+                        {
+                            "Id": "ceremorph_punishment_severity",
+                            "Name": "Severity of Worsened Symptoms",
+                            "Type": "slider_int",
+                            "Default": 1,
+                            "Description": "Stacks of Worsened Symptoms gained per use",
+                            "Handles": {
+                                "DescriptionHandle": "h89a84957c2734905b4f6ecf08ee68eb5d2c4",
+                                "NameHandle": "hdfc493e84a164fcc9df06faa786b4e17e99c"
+                            },
+                            "Options": {
+                                "Min": 0,
+                                "Max": 2
+                            }
+                        },
+                        {
+                            "Id": "worsened_per_extra_day",
+                            "Name": "Symptoms Worsened Per Extra Day",
+                            "Type": "slider_int",
+                            "Default": 2,
+                            "Description": "How many stacks of Symptoms Worsened a character can gain in a single day before the disease takes an extra day from them at their next long rest. Every full set counts, so gaining twice this many costs two extra days. Set to 0 to turn extra days off.",
+                            "Handles": {
+                                "DescriptionHandle": "h51b0f8e5f685404bb26d13f18c4afacca1d7",
+                                "NameHandle": "h94c0562852884404abe8fcd9d02fb56f808a"
+                            },
+                            "Options": {
+                                "Min": 0,
+                                "Max": 3
+                            }
+                        }
+                    ],
+                    "SectionDescription": "Using a tadpole power - an illithid ability in combat, a reaction, or an illithid dialogue option - gives the user stacks of Symptoms Worsened, which lower every ability score until their next short or long rest. Gaining too many in a single day also pushes their ceremorphosis forward by extra days at the next long rest."
+                },
+                {
+                    "SectionId": "suppress_symptoms",
+                    "SectionName": "Suppressing Symptoms",
+                    "Settings": [
+                        {
+                            "Id": "suppression_enable",
+                            "Name": "Tadpoles Suppress Symptoms",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "Should consuming a tadpole to unlock a new power suppress symptoms?",
+                            "Handles": {
+                                "DescriptionHandle": "ha07a4db75b62431c9ab2eb3e6ddbf6ba105d",
+                                "NameHandle": "he59423a4769b4c428582dcffe1bbcc64d99c"
+                            }
+                        },
+                        {
+                            "Id": "suppression_amount",
+                            "Name": "How well are symptoms suppressed?",
+                            "Description": "Are the current stage's ability score penalties suppressed entirely, or only halved?",
+                            "Type": "enum",
+                            "Default": "Partial Up",
+                            "Options": {
+                                "Choices": [
+                                    "Full",
+                                    "Partial Up",
+                                    "Partial Down"
+                                ]
+                            },
+                            "Handles": {
+                                "NameHandle": "h1f557dddf8bc4cbbbce2174c7187b51eg622",
+                                "ChoicesHandles": [
+                                    "h2fcb0ef3814d4881b74b618dcb0b67fd0ad8",
+                                    "hbe4aabf42fb746829a7ac12b5fbb584831e6",
+                                    "h2f8f1e12b17f4f36bffbda819b3c51c53d39"
+                                ]
+                            }
+                        },
+                        {
+                            "Id": "suppression_length",
+                            "Name": "How long are symptoms suppressed?",
+                            "Description": "For how long will suppressing symptoms last?",
+                            "Type": "enum",
+                            "Default": "Until Long Rest",
+                            "Options": {
+                                "Choices": [
+                                    "Until Long Rest",
+                                    "Until Short Rest"
+                                ]
+                            },
+                            "Handles": {
+                                "NameHandle": "h86542e8dc16f4e86a46a31e5c3cb17e1f03f",
+                                "DescriptionHandle": "h0963fa96f0ec47d7b098d8ad4f6e49e40503",
+                                "ChoicesHandles": [
+                                    "h6a88f45f601c41398909bc71bbff4992742f",
+                                    "hb4c073cdee194e83b9146844ae6fe68e0d1b"
+                                ]
+                            }
+                        },
+                        {
+                            "Id": "cures_enable",
+                            "Name": "Allow Cure Attempts",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "Do cure attempts work?",
+                            "Handles": {
+                                "NameHandle": "h467cd3470d2845be8358554edf846dda52d5",
+                                "DescriptionHandle": "hdf88be08b22347ec970e70e10984edab56c1"
+                            }
+                        }
+                    ]
+                }
+            ],
+            "Handles": {
+                "NameHandle": "ha4fba1feaf824025b5b00639ddc74bb8091e"
+            }
+        },
+        {
+            "TabId": "ceremorph_companions",
+            "TabName": "Companions",
+            "Sections": [
+                {
+                    "SectionId": "enable_companions",
+                    "SectionName": "Affect Companions",
+                    "Settings": [
+                        {
+                            "Id": "toggle_companion_infection",
+                            "Name": "Affect Companions",
+                            "Description": "Should tadpoled, non player origin characters be affected by the disease?",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Handles": {
+                                "NameHandle": "hc8f7d792a47d4bad8245acd7f99b7bac4e73",
+                                "DescriptionHandle": "h35480ffccc804512a06330f6ad01540eag86"
+                            }
+                        }
+                    ],
+                    "Handles": {
+                        "NameHandle": "h3b94df16bc704a13a4fcb8249a26b04062e0"
+                    }
+                },
+                {
+                    "SectionId": "gameover_companions",
+                    "SectionName": "Companions",
+                    "SectionDescription": "What happens to companions that transform before the player?",
+                    "Settings": [
+                        {
+                            "Id": "gameover_companions_options",
+                            "Name": "Companion Options",
+                            "Description": "When a companion transforms, what happens?",
+                            "Type": "enum",
+                            "Default": "Transformation",
+                            "Options": {
+                                "Choices": [
+                                    "Death",
+                                    "Transformation"
+                                ]
+                            },
+                            "Handles": {
+                                "NameHandle": "h9f575bd703ac48a5b94d9233d21d661265fb",
+                                "DescriptionHandle": "h9fe515990b644a5682067e6ec3124e001981",
+                                "ChoicesHandles": [
+                                    "he26eb6558d1f4daba6159035ee47156ef894",
+                                    "ha6c57003b7524fa2be6724dbacefbdfa39f4"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

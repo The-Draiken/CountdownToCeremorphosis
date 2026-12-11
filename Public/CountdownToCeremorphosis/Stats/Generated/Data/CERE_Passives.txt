@@ -1,0 +1,48 @@
+new entry "CERE_Passive_Ceremorphosis"
+type "PassiveData"
+data "Properties" "Highlighted"
+data "DisplayName" "h7bd4ec29d2ee4f66a7def627fb94e16129a1"
+data "Description" "h3db05ff92ebe4019b6f2bcbe69d164b86d10"
+data "Icon" "PassiveFeature_CRE_GithInfirmary_Awakened"
+data "Boosts" "Tag(ILLITHID)"
+data "StatsFunctorContext" "OnStatusApplied;OnStatusRemoved"
+data "StatsFunctors" "IF(not AbilityGreaterThan('Strength',0)):ApplyStatus('ABILITYSCORE_DEATH',100,-1);IF(not AbilityGreaterThan('Strength',0)):Kill();IF(not AbilityGreaterThan('Constitution',0)):ApplyStatus('ABILITYSCORE_DEATH',100,-1);IF(not AbilityGreaterThan('Constitution',0)):Kill();IF(not AbilityGreaterThan('Dexterity',0)):ApplyStatus('ABILITYSCORE_DEATH',100,-1);IF(not AbilityGreaterThan('Dexterity',0)):Kill();IF(not AbilityGreaterThan('Intelligence',0)):ApplyStatus('ABILITYSCORE_DEATH',100,-1);IF(not AbilityGreaterThan('Intelligence',0)):Kill();IF(not AbilityGreaterThan('Wisdom',0)):ApplyStatus('ABILITYSCORE_DEATH',100,-1);IF(not AbilityGreaterThan('Wisdom',0)):Kill();IF(not AbilityGreaterThan('Charisma',0)):ApplyStatus('ABILITYSCORE_DEATH',100,-1);IF(not AbilityGreaterThan('Charisma',0)):Kill();"
+
+// Ring of Mind Shielding (UNI_UND_RingOfMindShielding) - replaces the base game's passive of the same name, which only
+// gave advantage on saves against being Charmed. The ring's own item entry is left alone so other mods that edit it
+// (e.g. Illithid Emporium) keep working; only the passive it grants changes.
+//  * Charm and fear immunity, Psychic resistance. The script also makes the wearer's ceremorphosis take twice as long.
+//  * TADPOLE_POWERS_BLOCKED: the vanilla tag that tadpole powers check before they can be used. The few that
+//    don't check it in vanilla (the four tadpole reactions and Mind Blast) get the check added at load time by
+//    Ceremorphosis_Shared.lua.
+//  * Illithid dialogue options are raw Wisdom ability checks (RollType RawAbility, Ability Wisdom). The roll is
+//    forced to a natural 1 (a critical failure, so it can't succeed) and given -99 in case anything raises it.
+//    Only raw Wisdom checks are touched - Wisdom skills like Perception and Insight, and every other ability, are not.
+new entry "UNI_UND_RingOfMindShielding_Passive"
+type "PassiveData"
+data "DisplayName" "hd9f81fa79ee74675be3fb4ce29862934cafe;1"
+data "Description" "hb157afded66042459cb03bf55031c2d137gb;1"
+data "Boosts" "StatusImmunity(SG_Charmed);StatusImmunity(SG_Frightened);Resistance(Psychic,Resistant);Tag(TADPOLE_POWERS_BLOCKED);RollBonus(RawAbility,-99,Wisdom);IF(IsAbilityChecked(Ability.Wisdom)):MaximumRollResult(RawAbility,1)"
+
+// Thought Shield (Great Old One warlock): its Psychic Resistance switches off while CERE_STATUS_SHIELD_BROKEN is on
+// the warlock, i.e. after they draw on the tadpole and until their next long rest. This entry inherits from the
+// existing passive ("using" itself), so only the two fields below change and other mods' edits to it are kept.
+// Same pattern as the base game's Blink_Check passive.
+new entry "Thought_Shield_Psychic_Resistance"
+type "PassiveData"
+using "Thought_Shield_Psychic_Resistance"
+data "BoostContext" "OnStatusApplied;OnStatusRemoved;OnCreate"
+data "BoostConditions" "not HasStatus('CERE_STATUS_SHIELD_BROKEN')"
+
+// Boo's Protection: Minsc's own Psychic Resistance, which the script gives him (CERE_EnsureBooProtection in
+// Ceremorphosis_Server.lua) and which makes his ceremorphosis take twice as long. Like Thought Shield, it switches
+// off while CERE_STATUS_SHIELD_BROKEN is on him, i.e. after he draws on the tadpole and until his next long rest.
+new entry "CERE_Passive_BooProtection"
+type "PassiveData"
+data "Properties" "Highlighted"
+data "DisplayName" "h0e6fea93b3e348d3ba93e9f9269ae0410a2d;1"
+data "Description" "h1e3dc1fe45064cd992b89788b55eeb5765ae;1"
+data "Icon" "Spell_Conjuration_FindFamiliar_Boo"
+data "Boosts" "Resistance(Psychic,Resistant)"
+data "BoostContext" "OnStatusApplied;OnStatusRemoved;OnCreate"
+data "BoostConditions" "not HasStatus('CERE_STATUS_SHIELD_BROKEN')"
