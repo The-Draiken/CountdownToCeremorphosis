@@ -44,7 +44,7 @@ local CERE_GITHYANKI_SHIELD_PASSIVES = {
     "MAG_Legendary_PsionicResistance_Passive",    -- Silver Sword of the Astral Plane
 }
 
--- Extra tooltip lines: stat -> localisation handle (Ceremorphosis_English.xml). Only set where there is none already.
+-- Extra tooltip lines: stat -> localisation handle (Ceremorphosis_English.loca.xml). Only set where there is none already.
 local CERE_EXTRA_DESCRIPTIONS = {
     MAG_Githborn_MagicEating_HalfPlate_Passive = "hd05ef4ea49764b5786b274714fb335d26f7e",
     MAG_Legendary_PsionicResistance_Passive    = "hd05ef4ea49764b5786b274714fb335d26f7e",

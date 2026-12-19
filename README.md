@@ -80,7 +80,7 @@ The mod is safe to add to an existing playthrough. Your party starts at Day 1, a
 
 ```
 CountdownToCeremorphosis/
-├── Localization/English/Ceremorphosis_English.xml   all in-game text
+├── Localization/English/Ceremorphosis_English.loca.xml   all in-game text
 ├── Mods/CountdownToCeremorphosis/
 │   ├── meta.lsx
 │   ├── MCM_blueprint.json                           settings menu
